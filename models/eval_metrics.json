@@ -1,0 +1,205 @@
+{
+  "checkpoint": "D:/martian-landing-segmentation/models/best_unet_mars.pth",
+  "test_patches": 80,
+  "footprint_radius_px": 12,
+  "confidence_threshold": 0.6,
+  "metrics": {
+    "mean_iou": 0.7481,
+    "mean_dice": 0.8295,
+    "pixel_accuracy": 0.9395,
+    "per_class": {
+      "Safe Flat Terrain": {
+        "class_id": 0,
+        "iou": 0.9315,
+        "dice": 0.9645,
+        "precision": 0.9687,
+        "recall": 0.9605
+      },
+      "Crater / Depression Hazard": {
+        "class_id": 1,
+        "iou": 0.3961,
+        "dice": 0.5675,
+        "precision": 0.5391,
+        "recall": 0.599
+      },
+      "Rough / Rocky / High-Slope Hazard": {
+        "class_id": 2,
+        "iou": 0.9168,
+        "dice": 0.9566,
+        "precision": 0.9576,
+        "recall": 0.9555
+      }
+    }
+  },
+  "confusion_matrix": [
+    [
+      3097406,
+      95187,
+      32352
+    ],
+    [
+      71554,
+      168259,
+      41108
+    ],
+    [
+      28587,
+      48644,
+      1659783
+    ]
+  ],
+  "sample_landing_analyses": [
+    {
+      "patch_id": "ctx_tile_000_p000",
+      "telemetry": {
+        "safe_terrain_pct": 66.29,
+        "crater_hazard_pct": 13.68,
+        "rough_hazard_pct": 20.03,
+        "certified_landing_pct": 21.62
+      },
+      "top_sites": [
+        {
+          "rank": 1,
+          "x": 222,
+          "y": 248,
+          "safety_score": 99.07,
+          "clearance_px": 36.4,
+          "clearance_m": 218.3,
+          "safe_confidence": 97.7
+        },
+        {
+          "rank": 2,
+          "x": 246,
+          "y": 240,
+          "safety_score": 98.83,
+          "clearance_px": 36.2,
+          "clearance_m": 216.9,
+          "safe_confidence": 97.1
+        },
+        {
+          "rank": 3,
+          "x": 9,
+          "y": 160,
+          "safety_score": 91.26,
+          "clearance_px": 31.6,
+          "clearance_m": 189.5,
+          "safe_confidence": 96.6
+        }
+      ]
+    },
+    {
+      "patch_id": "ctx_tile_001_p004",
+      "telemetry": {
+        "safe_terrain_pct": 33.32,
+        "crater_hazard_pct": 40.68,
+        "rough_hazard_pct": 26.01,
+        "certified_landing_pct": 11.61
+      },
+      "top_sites": [
+        {
+          "rank": 1,
+          "x": 8,
+          "y": 93,
+          "safety_score": 98.9,
+          "clearance_px": 41.0,
+          "clearance_m": 245.9,
+          "safe_confidence": 97.2
+        },
+        {
+          "rank": 2,
+          "x": 32,
+          "y": 106,
+          "safety_score": 98.85,
+          "clearance_px": 36.6,
+          "clearance_m": 219.3,
+          "safe_confidence": 97.1
+        },
+        {
+          "rank": 3,
+          "x": 55,
+          "y": 113,
+          "safety_score": 98.21,
+          "clearance_px": 36.0,
+          "clearance_m": 215.8,
+          "safe_confidence": 95.6
+        }
+      ]
+    },
+    {
+      "patch_id": "ctx_tile_008_p008",
+      "telemetry": {
+        "safe_terrain_pct": 59.59,
+        "crater_hazard_pct": 8.32,
+        "rough_hazard_pct": 32.1,
+        "certified_landing_pct": 33.91
+      },
+      "top_sites": [
+        {
+          "rank": 1,
+          "x": 186,
+          "y": 184,
+          "safety_score": 99.31,
+          "clearance_px": 37.2,
+          "clearance_m": 223.2,
+          "safe_confidence": 98.3
+        },
+        {
+          "rank": 2,
+          "x": 204,
+          "y": 200,
+          "safety_score": 99.31,
+          "clearance_px": 38.3,
+          "clearance_m": 230.1,
+          "safe_confidence": 98.3
+        },
+        {
+          "rank": 3,
+          "x": 168,
+          "y": 166,
+          "safety_score": 99.26,
+          "clearance_px": 42.3,
+          "clearance_m": 254.1,
+          "safe_confidence": 98.1
+        }
+      ]
+    },
+    {
+      "patch_id": "ctx_tile_009_p012",
+      "telemetry": {
+        "safe_terrain_pct": 73.56,
+        "crater_hazard_pct": 12.16,
+        "rough_hazard_pct": 14.28,
+        "certified_landing_pct": 36.87
+      },
+      "top_sites": [
+        {
+          "rank": 1,
+          "x": 136,
+          "y": 98,
+          "safety_score": 99.14,
+          "clearance_px": 36.0,
+          "clearance_m": 216.0,
+          "safe_confidence": 97.8
+        },
+        {
+          "rank": 2,
+          "x": 20,
+          "y": 234,
+          "safety_score": 99.11,
+          "clearance_px": 36.2,
+          "clearance_m": 217.0,
+          "safe_confidence": 97.8
+        },
+        {
+          "rank": 3,
+          "x": 186,
+          "y": 243,
+          "safety_score": 99.1,
+          "clearance_px": 36.8,
+          "clearance_m": 220.5,
+          "safe_confidence": 97.8
+        }
+      ]
+    }
+  ]
+}

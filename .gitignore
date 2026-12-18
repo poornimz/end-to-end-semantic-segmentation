@@ -1,0 +1,63 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing & linters
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit secrets & logs
+.streamlit/secrets.toml
+*.log
+
+# Large generated datasets (reproducible via src/dataset_downloader.py & src/preprocessing.py)
+data/raw/tiles/
+data/raw/masks/
+data/raw/raw_manifest.json
+data/processed/train/
+data/processed/val/
+data/processed/test/
+data/processed/split_manifest.json
+
+# Uncomment below if you prefer not to commit trained weights (~30 MB) to Git:
+# models/*.pth
+# models/*.h5
